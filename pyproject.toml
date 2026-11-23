@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctlink"
+version = "1.0.0"
+description = "CTLink: a text-prompted segmentation model for linking radiology report findings to 3D chest CT scans"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+  "voxtell @ git+https://github.com/MIC-DKFZ/VoxTell.git",
+  "torch>=2.4",
+  "nnunetv2",
+  "nibabel",
+  "numpy",
+  "scipy",
+  "einops",
+  "positional-encodings",
+]
+
+[tool.setuptools]
+packages = ["ctlink"]
+
+[tool.setuptools.package-data]
+ctlink = ["resources/*.json"]

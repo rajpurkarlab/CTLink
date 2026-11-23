@@ -1,0 +1,11 @@
+{
+  "_comment": "Dataset sources: name -> dataset JSON, split key, segmentation folder (or a list of folders, searched in order), partial-label flag. ${CTLINK_DATA} is replaced by the environment variable of that name. ${CTLINK_DATA}/ReXGroundingCT is the Hugging Face dataset rajpurkarlab/ReXGroundingCT as downloaded. CT volumes are read from ${CTLINK_DATA}/CT-RATE/volumes/<name>; TotalSegmentator 'total' masks (for post-processing) from ${CTLINK_DATA}/CT-RATE/ts_total/<name>.",
+  "ct_dir": "${CTLINK_DATA}/CT-RATE/volumes",
+  "ts_dir": "${CTLINK_DATA}/CT-RATE/ts_total",
+  "sources": {
+    "v1_train":           {"json": "${CTLINK_DATA}/ReXGroundingCT/dataset.json", "split": "train", "seg_dir": "${CTLINK_DATA}/ReXGroundingCT/segmentations", "partial": true},
+    "v1_train_corrected": {"json": "${CTLINK_DATA}/ReXGroundingCT/dataset_v1_corrected.json", "split": "train", "seg_dir": ["${CTLINK_DATA}/ReXGroundingCT/segmentations_v1_corrected", "${CTLINK_DATA}/ReXGroundingCT/segmentations"], "partial": true},
+    "v2_train":           {"json": "${CTLINK_DATA}/ReXGroundingCT/dataset_v2.json", "split": "train", "seg_dir": "${CTLINK_DATA}/ReXGroundingCT/segmentations", "partial": false},
+    "val":                {"json": "${CTLINK_DATA}/ReXGroundingCT/MICCAI_challenge_dataset.json", "split": "val", "seg_dir": "${CTLINK_DATA}/ReXGroundingCT/segmentations", "partial": false}
+  }
+}
