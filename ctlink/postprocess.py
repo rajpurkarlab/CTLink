@@ -28,7 +28,8 @@ PRIORS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 
 # settings used in the paper
 PRESETS = {
-    # single CTLink model (min_size 10 = the challenge evaluator's own minimum component size)
+    # single CTLink model (min_size 10 = the challenge evaluator's own minimum component size; chosen on the validation set).
+    # The paper's single-model test-set results (Table 3) used min_size=50 (predict.py --min_size 50).
     "single": dict(thr=0.5, thr_nonfocal=0.9, dilate=32, gate_hu=910, gate_dilate=3, nodule_cap=0, rel_filter=0.05,
                    fill_empty=0, min_size=10),
     # CTLink ensemble (mean of seven models' probability maps)

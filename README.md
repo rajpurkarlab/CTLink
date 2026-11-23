@@ -45,6 +45,9 @@ Add `--ts_total` (a [TotalSegmentator](https://github.com/wasserth/TotalSegmenta
 finding to the lobes its sentence names. Replace `--checkpoints ...` with `--ensemble weights/ensemble` to run the
 seven-model ensemble.
 
+The single model removes predicted components smaller than 10 voxels by default (the setting chosen on the validation
+set). The single-model CTLink results on the test set in the paper (Table 3) were produced with `--min_size 50`.
+
 ## Training
 
 ```bash
