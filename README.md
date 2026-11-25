@@ -5,7 +5,7 @@
 Give CTLink a chest CT scan and a sentence from its report, such as *"Two nodules in the right lower lobe"*, and it
 returns a 3D mask of that finding.
 
-CTLink is fine-tuned from [VoxTell](https://github.com/MIC-DKFZ/VoxTell) on
+CTLink is fine-tuned from [VoxTell](https://huggingface.co/mrokuss/VoxTell) v1.1 ([code](https://github.com/MIC-DKFZ/VoxTell)) on
 [ReXGroundingCT and ReXGroundingCTv2](https://huggingface.co/datasets/rajpurkarlab/ReXGroundingCT).
 Weights: [huggingface.co/rajpurkarlab/CTLink](https://huggingface.co/rajpurkarlab/CTLink).
 
