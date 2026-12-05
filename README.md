@@ -59,7 +59,14 @@ bash scripts/train_ensemble_members.sh    # the other six ensemble members
 
 ## Citation
 
-Coming soon.
+```bibtex
+@article{baharoon2026ctlink,
+  title={CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans},
+  author={Baharoon, Mohammed and Kim, Sung Eun and Alabbad, Mahmoud Hussain and Bijnens, Lucas and Piracha, Ali and Alwasiah, Reem and Yahyan, Talal and Alamoudi, Abdulrahman and Alshehri, Mashael and Alsager, Rayan and others},
+  journal={arXiv preprint arXiv:2611.31222},
+  year={2026}
+}
+```
 
 ## License
 
